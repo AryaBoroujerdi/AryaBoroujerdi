@@ -36,37 +36,37 @@ A command-line calculator developed in C++.
 
 ---
 
-### GitHub Statistics
+
 
 
 <h3 align="center">GitHub Statistics</h3>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=AryaBoroujerdi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
+    src="https://github-stats-extended.vercel.app/api?username=AryaBoroujerdi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
     height="160"
     alt="GitHub Statistics"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryaBoroujerdi&layout=compact&hide_border=true&theme=transparent&langs_count=6"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=AryaBoroujerdi&layout=compact&hide_border=true&theme=transparent&langs_count=6"
     height="160"
     alt="Most Used Languages"
   />
 </p>
 
 
-### Contribution Activity
 
 
 <h3 align="center">Contribution Activity</h3>
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=AryaBoroujerdi&bg_color=00000000&color=58A6FF&line=58A6FF&point=FFFFFF&hide_border=true&area=true"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=AryaBoroujerdi&bg_color=00000000&color=58A6FF&line=58A6FF&point=FFFFFF&hide_border=true&area=true"
     width="95%"
     alt="Contribution Activity Graph"
   />
 </p>
+
 
 
 ---
