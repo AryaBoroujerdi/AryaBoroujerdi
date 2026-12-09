@@ -1,4 +1,4 @@
-# Arya Boroujerdi
+# Arya Rahim-Boroujerdi
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&height=50&lines=High+School+Student;Self-Taught+Developer;Learning+C%2B%2B+%26+Game+Development" alt="Typing animation" />
