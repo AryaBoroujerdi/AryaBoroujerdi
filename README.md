@@ -13,9 +13,9 @@
        width="220"
        alt="Animated white pigeon" />
 </p>
----
 
-### About Me
+<p align="center">
+  ### About me
 
 I'm a high school student interested in Computer Science and Software Development.
 
