@@ -8,6 +8,11 @@
   <em>Learning. Building. Improving.</em>
 </p>
 
+<p align="center">
+  <img src="assets/github-pigeon-small(1).gif"
+       width="220"
+       alt="Animated white pigeon" />
+</p>
 ---
 
 ### About Me
