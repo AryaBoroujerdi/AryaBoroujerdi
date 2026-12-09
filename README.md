@@ -18,7 +18,6 @@
 
 I'm a high school student interested in Computer Science and Software Development.
 
-- Currently learning **C++**.
 - Interested in **Software Engineering** and **Game Development**.
 - Exploring programming through personal projects.
 - Focused on building a strong foundation in computer science.
