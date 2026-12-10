@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/banner.gif" width="760" alt="A white pigeon in flight — Learning, Building, Improving">
+  <img src="./assets/Dove’s Journey Through Learning.gif" width="760" alt="A white pigeon in flight — Learning, Building, Improving">
 </p>
 
 ## About Me
