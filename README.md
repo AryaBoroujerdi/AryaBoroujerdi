@@ -37,7 +37,6 @@ Built as a practical exercise in programming fundamentals, arithmetic operations
 
 [View Repository](https://github.com/AryaBoroujerdi/cpp_calculator)
 
-<p align="center">
   ## Currently Learning
 
 | Area | Focus |
@@ -45,19 +44,37 @@ Built as a practical exercise in programming fundamentals, arithmetic operations
 | C++ | Programming fundamentals, problem-solving, OOP |
 | Game Development | Godot, 2D game mechanics |
 | Software Engineering | Code quality, debugging, project structure |
-</p>
+
 
 ## Beyond the Code
 
 I believe becoming a better developer comes from more than just writing code. Experimenting, learning from mistakes, and consistently building projects are all part of the process.
 
-GitHub Statistics
 
-<p align="center">   <img height="160" src="https://github-readme-stats.vercel.app/api?username=AryaBoroujerdi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github" alt="GitHub statistics" />   <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryaBoroujerdi&layout=compact&hide_border=true&theme=transparent&langs_count=6" alt="Most used languages" /> </p>
+### GitHub Statistics
 
-Contribution Activity
+<p align="center">
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api?username=AryaBoroujerdi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
+    alt="Arya's GitHub Statistics"
+  />
+  <img
+    height="165"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryaBoroujerdi&layout=compact&hide_border=true&theme=transparent&langs_count=6"
+    alt="Most Used Languages"
+  />
+</p>
 
-<p align="center">   <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=AryaBoroujerdi&bg_color=00000000&color=58A6FF&line=58A6FF&point=FFFFFF&hide_border=true&area=true" alt="Contribution activity graph" /> </p>
+### Contribution Activity
+
+<p align="center">
+  <img
+    width="95%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=AryaBoroujerdi&bg_color=00000000&color=58A6FF&line=58A6FF&point=FFFFFF&hide_border=true&area=true"
+    alt="GitHub Contribution Activity"
+  />
+</p>
 
 ---
 
