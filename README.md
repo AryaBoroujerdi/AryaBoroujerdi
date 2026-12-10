@@ -8,6 +8,7 @@
   <img src="./assets/Dove’s Journey Through Learning.gif" width="760" alt="A white pigeon in flight — Learning, Building, Improving">
 </p>
 
+---
 ## About Me
 
 I'm a high school student interested in software engineering and game development, learning through independent study and hands-on projects.
@@ -17,15 +18,18 @@ I'm a high school student interested in software engineering and game developmen
 - Interested in problem-solving, software design, and building things from scratch.
 - I value consistency, experimentation, and continuous improvement.
 
-## Technologies & Tools
+## Technologies
 
 **Languages**
-<br>
-C++ · Python · HTML · CSS
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=cpp,python,html,css&theme=dark" alt="Technologies" />
+</p>
 
 **Tools & Platforms**
-<br>
-Git · GitHub · VS Code · Godot
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,godot&theme=dark" alt="tools" />
+</p>
 
 ## Featured Project
 
@@ -45,10 +49,13 @@ Built as a practical exercise in programming fundamentals, arithmetic operations
 | Game Development | Godot, 2D game mechanics |
 | Software Engineering | Code quality, debugging, project structure |
 
+---
 
 ## Beyond the Code
 
 I believe becoming a better developer comes from more than just writing code. Experimenting, learning from mistakes, and consistently building projects are all part of the process.
+
+---
 
 
 ### GitHub Statistics
@@ -56,24 +63,22 @@ I believe becoming a better developer comes from more than just writing code. Ex
 <p align="center">
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api?username=AryaBoroujerdi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github"
-    alt="Arya's GitHub Statistics"
+    src="https://github-stats-extended.vercel.app/api?username=AryaBoroujerdi&show_icons=true&hide_border=true&theme=transparent"
+    alt="GitHub Statistics"
   />
   <img
     height="165"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=AryaBoroujerdi&layout=compact&hide_border=true&theme=transparent&langs_count=6"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=AryaBoroujerdi&layout=compact&hide_border=true&theme=transparent&langs_count=6"
     alt="Most Used Languages"
   />
 </p>
 
-### Contribution Activity
+---
 
 <p align="center">
-  <img
-    width="95%"
-    src="https://github-readme-activity-graph.vercel.app/graph?username=AryaBoroujerdi&bg_color=00000000&color=58A6FF&line=58A6FF&point=FFFFFF&hide_border=true&area=true"
-    alt="GitHub Contribution Activity"
-  />
+  <a href="https://github.com/AryaBoroujerdi">
+    <img src="https://img.shields.io/badge/GitHub-AryaBoroujerdi-181717?style=flat-square&logo=github" alt="GitHub Profile"/>
+  </a>
 </p>
 
 ---
