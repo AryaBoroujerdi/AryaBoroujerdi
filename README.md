@@ -5,13 +5,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/Dove’s Journey Through Learning.gif" width="50%" alt="Learning • Building • Improving" />
-</p>
-
-<p align="center">
-  <img src="assets/github-pigeon-small(1).gif"
-       width="220"
-       alt="Animated white pigeon" />
+  <img src="./assets/Dove’s Journey Through Learning.gif" width="800" alt="Learning • Building • Improving" />
 </p>
 
   ### About me
