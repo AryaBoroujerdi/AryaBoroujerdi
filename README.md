@@ -1,45 +1,58 @@
 # Arya Rahim-Boroujerdi
 
-<p align="center">   <img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=22&duration=3000&pause=1000&color=C9D1D9&center=true&vCenter=true&width=600&height=50&lines=High+School+Student;Self-Taught+Developer;Learning+C%2B%2B+%26+Game+Development](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=22\&duration=3000\&pause=1000\&color=C9D1D9\&center=true\&vCenter=true\&width=600\&height=50\&lines=High+School+Student;Self-Taught+Developer;Learning+C%2B%2B+%26+Game+Development)" alt="Typing animation" /> </p>
+<p align="center">
+  <strong>HIGH SCHOOL STUDENT · SELF-TAUGHT DEVELOPER</strong>
+  <br>
+  Software Engineering & Game Development
+</p>
 
-<p align="center">   <img src="./assets/Dove’s Journey Through Learning.gif" width="800" alt="Learning • Building • Improving" /> </p>
+<p align="center">
+  <img src="./assets/banner.gif" width="760" alt="A white pigeon in flight — Learning, Building, Improving">
+</p>
 
 ## About Me
 
-I'm a high school student exploring software development through independent learning and hands-on projects.
+I'm a high school student interested in software engineering and game development, learning through independent study and hands-on projects.
 
-- Interested in **Software Engineering** and **Game Development**.
-- Currently focusing on **C++** and strengthening my programming fundamentals.
-- Learning by building projects, experimenting, and solving problems.
-- Always looking for opportunities to improve and expand my knowledge.
+- Currently focusing on **C++** and programming fundamentals.
+- Exploring **2D game development** with Godot.
+- Interested in problem-solving, software design, and building things from scratch.
+- I value consistency, experimentation, and continuous improvement.
 
 ## Technologies & Tools
 
-<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=cpp,python,html,css,git,github,vscode,godot&theme=dark](https://skillicons.dev/icons?i=cpp,python,html,css,git,github,vscode,godot\&theme=dark)" alt="Technologies and tools" />
-</p>
+**Languages**
+<br>
+C++ · Python · HTML · CSS
 
-## Featured Projects
+**Tools & Platforms**
+<br>
+Git · GitHub · VS Code · Godot
 
-[**C++ Calculator**](https://github.com/AryaBoroujerdi/cpp_calculator)
+## Featured Project
 
-A command-line calculator built independently using C++. An early project exploring fundamental programming concepts, user input, and arithmetic operations.
+### [C++ Calculator](https://github.com/AryaBoroujerdi/cpp_calculator)
 
-## Currently Exploring
+A command-line calculator developed independently in C++.
 
-- **C++** — Programming fundamentals, problem-solving, and object-oriented programming.
-- **Game Development** — Building 2D games and learning Godot.
-- **Software Development** — Improving code quality, project structure, and development practices.
+Built as a practical exercise in programming fundamentals, arithmetic operations, variables, user input, and basic program logic.
 
-## GitHub Statistics
+[View Repository](https://github.com/AryaBoroujerdi/cpp_calculator)
 
-<p align="center">
-&#x20; <img src="[https://github-stats-extended.vercel.app/api?username=AryaBoroujerdi&show_icons=true&hide_border=true&theme=transparent&rank_icon=github](https://github-stats-extended.vercel.app/api?username=AryaBoroujerdi\&show_icons=true\&hide_border=true\&theme=transparent\&rank_icon=github)" height="160" alt="GitHub statistics" />
-&#x20; <img src="[https://github-stats-extended.vercel.app/api/top-langs/?username=AryaBoroujerdi&layout=compact&hide_border=true&theme=transparent&langs_count=6](https://github-stats-extended.vercel.app/api/top-langs/?username=AryaBoroujerdi\&layout=compact\&hide_border=true\&theme=transparent\&langs_count=6)" height="160" alt="Most used languages" />
-</p>
+## Currently Learning
+
+| Area | Focus |
+|---|---|
+| C++ | Programming fundamentals, problem-solving, OOP |
+| Game Development | Godot, 2D game mechanics |
+| Software Engineering | Code quality, debugging, project structure |
+
+## Beyond the Code
+
+I believe becoming a better developer comes from more than just writing code. Experimenting, learning from mistakes, and consistently building projects are all part of the process.
 
 ---
 
 <p align="center">
-&#x20; \<sub>Learning. Building. Improving.\</sub>
+  <sub>LEARNING · BUILDING · IMPROVING</sub>
 </p>
