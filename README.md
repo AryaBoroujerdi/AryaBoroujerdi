@@ -47,7 +47,7 @@ Supports basic arithmetic operations and provides practical experience with vari
 |---|---|
 | C++ | Programming fundamentals, problem-solving, OOP |
 | Game Development | Godot, 2D game mechanics |
-| Software Engineering | Code quality, debugging, project structure |
+| Advanced Python | OOP, Finishing some unfinished projects |
 
 ---
 
@@ -72,15 +72,15 @@ Supports basic arithmetic operations and provides practical experience with vari
   <a href="https://github.com/AryaBoroujerdi">
     <img src="https://img.shields.io/badge/GitHub-AryaBoroujerdi-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/arya-rahim-boroujerdi-29b277455/">
     <img src="https://img.shields.io/badge/LinkedIn-Arya_Rahim_Boroujerdi-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.instagram.com/arya.boroujerdi88/">
     <img src="https://img.shields.io/badge/Instagram-%40arya.boroujerdi88-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram"/>
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://t.me/aryadotcom">
     <img src="https://img.shields.io/badge/Telegram-%40aryadotcom-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
   </a>
@@ -92,5 +92,5 @@ Supports basic arithmetic operations and provides practical experience with vari
   <sub>LEARNING · BUILDING · IMPROVING</sub>
 </p>
 <p align="center">
-  <sub>Designed and maintained by Arya Boroujerdi</sub>
+  <sub>Designed and maintained by Arya R. Boroujerdi</sub>
 </p>
