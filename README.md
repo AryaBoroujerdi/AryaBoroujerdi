@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <em>Learning. Building. Improving.</em>
+  <img src="./assets/Dove’s Journey Through Learning.gif" width="100%" alt="Learning • Building • Improving" />
 </p>
 
 <p align="center">
